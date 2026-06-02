@@ -1,3 +1,11 @@
+//
+//  LowPassFilter.swift
+//  AirTouch
+//
+//  Created by Aryan Pathak on 03/06/26.
+//
+
+
 final class LowPassFilter {
 
     private var alpha: Double

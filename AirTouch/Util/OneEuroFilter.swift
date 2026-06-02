@@ -1,3 +1,11 @@
+//
+//  OneEuroFilter.swift
+//  AirTouch
+//
+//  Created by Aryan Pathak on 03/06/26.
+//
+
+
 import Foundation
 
 final class OneEuroFilter {

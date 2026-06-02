@@ -1,4 +1,13 @@
+//
+//  PointOneEuroFilter.swift
+//  AirTouch
+//
+//  Created by Aryan Pathak on 03/06/26.
+//
+
+
 import CoreGraphics
+import QuartzCore
 
 final class PointOneEuroFilter {
 
